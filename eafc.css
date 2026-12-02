@@ -75,6 +75,49 @@ header {
  
 }
 
+
+
+ul-nav li a {
+    font-weight: bold;
+    font-size: 16px;
+    text-decoration: none; 
+    color: white;        
+    display: inline-flex;
+    align-items: center;
+    gap: 15px;          
+}
+
+.ul-nav{
+
+    transition: all ease-in-out 0.2s;
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    display: flex;
+    list-style: none;
+  
+
+
+
+}
+
+.ul-nav :hover{
+
+    color: #0703ff;
+    transform: scale(1.02);
+    
+
+
+
+}
+
+
+
+
+
+
+
+
 .sidebar-list{
 
     display: flex;
