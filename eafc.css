@@ -429,6 +429,153 @@ footer {
     cursor: pointer;
 }
 
+
+
+@media (max-width: 768px) {
+
+    header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 5px 15px;
+        box-sizing: border-box;
+    }
+
+    .nav-bar {
+        padding-left: 0;
+        margin-right: 0;
+        gap: 15px;
+    }
+
+    .nav-list {
+        padding-right: 0;
+    }
+
+    .ul-list {
+        margin-right: 0;
+        gap: 15px;
+        padding-left: 0;
+    }
+
+    .redes-sociais {
+        display: none;
+    }
+
+    .user {
+        min-width: auto;
+        position: static;
+        padding: 0 12px;
+        font-size: 14px;
+    }
+
+    .logo {
+    cursor: pointer;
+    width: 50px; 
+    height: 50px;
+}
+    
+    
+
+
+
+    .ul-nav{
+
+        display: none;
+
+
+
+    }
+
+
+
+
+
+    
+    
+    .sidebar-list{
+
+        display: none;
+
+    }
+    
+
+    .div-principal {
+        width: 100%;
+
+        background-size: cover;
+        height: auto;
+        border-radius: 0px;
+        padding: 30px 15px;
+        box-sizing: border-box;
+    }
+
+
+    .titulo .estamos-online{
+
+        margin-bottom: 60px;
+
+
+    }
+
+
+
+    .titulo h1 {
+        margin-bottom: 50px;
+        font-size: 30px;
+        text-align: center;
+        margin-top: 20px;
+    }
+
+    .p-titulo {
+      display: none;
+    }
+
+    .estamos-online {
+        border-color: #0703ff solid 1px;
+   
+        inset-inline: 1px solid rgb(0, 47, 255);
+        width: 170px;
+        font-size: 14px;
+    }
+
+    .pesquisa, .pesquisa form, .div-pesquisa {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .botão-pesquisa {
+        width: 90vw;
+        max-width: 380px;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+        width: 100%;
+        max-width:410px;
+        padding: 0 15px;
+        box-sizing: border-box;
+        gap: 55px;
+        margin: 30px auto;
+    }
+
+    [class^="Card-"] {
+        width: 100%;
+        max-width: 100%;
+    }
+
+
+    .footer-container {
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+}
+
+
+
+
+
+
 .footer-bottom {
     margin-top: 30px;
     padding-top: 20px;
